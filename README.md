@@ -27,7 +27,7 @@ I build backend services and the AI systems that run on them: log pipelines that
 
 At work I built an MCP server for an HRMS app, so AI agents and tools can look up holidays, assigned tasks and more.
 
-During my internship I also worked on LLM evals for a Gemini model upgrade: unit tests that checked the answers our prompts produced, and human review to refine the prompts.
+I also worked on LLM evals for a Gemini model upgrade: unit tests that checked the answers our prompts produced, and human review to refine the prompts.
 
 ---
 
