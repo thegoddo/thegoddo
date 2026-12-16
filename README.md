@@ -4,35 +4,83 @@
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/thegoddo/thegoddo/main/assets/crew.png" alt="Strawhat crew art" width="25%" align="right" />
-<img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=50&duration=4000&pause=300&color=A7A459&center=true&vCenter=true&multiline=true&repeat=false&random=false&width=1300&height=140&lines=Hello+hello;I%27m+theGoddo%2C+a+tech+goblin+and+strawhat+crew+wannabe+%E2%9C%A9" alt="Typing intro banner" width="70%" />
-<br><br>
+<img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=600&size=30&duration=3500&pause=1000&color=A7A459&center=true&vCenter=true&width=760&height=60&lines=Hello+hello%2C+I%27m+theGoddo;I+build+backends%2C+systems+and+AI+tooling;Interpreters%2C+emulators%2C+gateways%2C+agents;Tech+goblin+and+strawhat+crew+wannabe+%E2%9C%A9" alt="Hello hello, I'm theGoddo. I build backends, systems and AI tooling. Interpreters, emulators, gateways, agents. Tech goblin and strawhat crew wannabe." width="70%" />
+
+<p>
+  <a href="https://thegoddo.me/"><img src="https://img.shields.io/badge/Portfolio-thegoddo.me-A7A459?style=for-the-badge&logoColor=white" alt="Portfolio: thegoddo.me" /></a>
+  <a href="https://www.linkedin.com/in/thegoddo"><img src="https://img.shields.io/badge/LinkedIn-thegoddo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: thegoddo" /></a>
+  <a href="mailto:biswajitshaw220@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
 <pre>
-    💼 SDE @ Figital Labs • Searching...
+    💼 SDE @ Figital Labs
     💻 System programming languages • Web Dev
     📖 Software architecture • Cyber Security
     🎮 Music • Games • Anime • Code • Art • One Piece
     🐾 Sheru 🐶 • samosa & biryani & litti - chokha 😋🍴
 </pre>
-<br>
+
 <br clear="right" />
-<br><br>
 </div>
+
+I like knowing how things work all the way down, so I build both ends: backend services and AI tools that hold up under real traffic, and the low-level pieces (interpreters, emulators, servers) underneath them.
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | What It Does | Stack | Links |
-| ------- | ------------ | ----- | ----- |
-| **AI Incident Investigator** | Takes uploaded or streamed logs, spots misbehaving services, groups related errors into incidents and finds the likely root cause | FastAPI · LangGraph · PostgreSQL · Redis · Next.js | [Code](https://github.com/thegoddo/ai_incident_investigator) |
-| **AI Code Intelligence** | Indexes a GitHub repo to answer questions about it, flag likely bugs and review pull requests | FastAPI · Gemini · pgvector · Tree-sitter | [Code](https://github.com/thegoddo/ai_code_intelligense) |
-| **Dispatch Load Balancer** | REST API that assigns delivery orders to vehicles: high priority first, never over capacity, nearest vehicle by Haversine distance | Java · Spring Boot · Docker | [Code](https://github.com/thegoddo/dispatch_load_balancer) · [Live](https://dispatch-load-balancer-ozup.onrender.com/swagger-ui.html) |
-| **Reactive Gateway** | Non-blocking API gateway with JWT auth, distributed rate limiting and circuit breaking in front of microservices | Spring Cloud Gateway · WebFlux | [Code](https://github.com/thegoddo/reactive_gateway) |
-| **Pathfinding Visualizer** | A\*, Dijkstra and SSSP animated on real OpenStreetMap roads of Bhopal | React · Vite · Leaflet · Turf.js | [Code](https://github.com/thegoddo/pathfinding-visualizer) · [Live](https://pathfinding-visualizer-nine-psi.vercel.app) |
-| **NetWatch** | Live 3D globe of DDoS attacks around the world, fed by Cloudflare Radar | MERN · Socket.io · Three.js | [Code](https://github.com/thegoddo/NETWATCH) |
-| **BaatCheet** | Real-time chat with typing indicators, OTP email verification, media and location sharing | React · TypeScript · Express · Socket.io · Redis | [Frontend](https://github.com/thegoddo/frontend) · [Backend](https://github.com/thegoddo/backend) · [Live](https://frontend-nu-eight-40.vercel.app) |
-| **Finance Backend** | Financial records API with role-based access, dashboard analytics and Swagger docs | Express · Prisma · MySQL · Zod · Vitest | [Code](https://github.com/thegoddo/finance_backend) |
-| **ImageKit** | Background removal and upscaling that run in the browser, so images never leave your machine | Express · EJS · TensorFlow.js · WebGPU | [Code](https://github.com/thegoddo/imagekit) |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔎 [AI Incident Investigator](https://github.com/thegoddo/ai_incident_investigator)
+
+Takes uploaded or streamed logs, spots misbehaving services, groups related errors into incidents and finds the likely root cause.
+
+📈 Catches **80%** of subtle faults at a 0.1% false-alarm rate, beating z-scores (73%) and Isolation Forest (3%) on 280 injected faults
+
+`FastAPI` `LangGraph` `PostgreSQL` `Redis` `Next.js`
+
+</td>
+<td width="50%" valign="top">
+
+### 🚚 [Dispatch Load Balancer](https://github.com/thegoddo/dispatch_load_balancer)
+
+REST API that assigns delivery orders to vehicles: high priority first, never over capacity, nearest vehicle by Haversine distance.
+
+⚡ Plans **20,000 orders across 200 vehicles** in under 5 seconds
+
+`Java` `Spring Boot` `Docker`
+
+<a href="https://dispatch-load-balancer-ozup.onrender.com/swagger-ui.html"><img src="https://img.shields.io/badge/Live_API-Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Live API docs" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 [AI Code Intelligence](https://github.com/thegoddo/ai_code_intelligense)
+
+Indexes a GitHub repo to answer questions about it, flag likely bugs and review pull requests.
+
+🐛 Found **7 of 7** planted bugs with no false alarms; right code in the top 10 for 10 of 11 questions
+
+`FastAPI` `Gemini` `pgvector` `Tree-sitter`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ [Reactive Gateway](https://github.com/thegoddo/reactive_gateway)
+
+Non-blocking API gateway with JWT auth, Redis-backed rate limiting and circuit breaking in front of microservices.
+
+🔌 Trips when half of the last 20 requests fail, then serves a fallback for 15 s instead of cascading
+
+`Spring Cloud Gateway` `WebFlux` `Resilience4j` `Redis`
+
+</td>
+</tr>
+</table>
 
 ### 🔧 Under the Hood
 
@@ -44,6 +92,14 @@ Things I build to learn how stuff actually works:
 - **[Mocker](https://github.com/thegoddo/mocker)**: tiny Docker-like container runtime in Bash
 - **[rm](https://github.com/thegoddo/rm)**: `rm` written in pure assembly
 - **[Download Manager](https://github.com/thegoddo/java-download-man-cli)**: multithreaded download manager CLI in Java
+
+### 🧩 More Projects
+
+- **[Pathfinding Visualizer](https://github.com/thegoddo/pathfinding-visualizer)** ([live](https://pathfinding-visualizer-nine-psi.vercel.app)): A\*, Dijkstra and SSSP animated on real OpenStreetMap roads of Bhopal
+- **[NetWatch](https://github.com/thegoddo/NETWATCH)**: live 3D globe of DDoS attacks around the world, fed by Cloudflare Radar
+- **BaatCheet** ([frontend](https://github.com/thegoddo/frontend) · [backend](https://github.com/thegoddo/backend) · [live](https://frontend-nu-eight-40.vercel.app)): real-time chat with typing indicators, OTP email verification, media and location sharing
+- **[Finance Backend](https://github.com/thegoddo/finance_backend)**: financial records API with role-based access, dashboard analytics and Swagger docs
+- **[ImageKit](https://github.com/thegoddo/imagekit)**: background removal and upscaling that run in the browser, so images never leave your machine
 
 ---
 
@@ -68,16 +124,7 @@ Things I build to learn how stuff actually works:
 
 ---
 
-## 🤝 Connect
-
-- **LinkedIn:** [thegoddo](https://www.linkedin.com/in/thegoddo)
-- **Portfolio:** [thegoddo.me](https://thegoddo.me/)
-- **Email:** [biswajitshaw220@gmail.com](mailto:biswajitshaw220@gmail.com)
-
----
-
 <div align="center">
 <img src="https://raw.githubusercontent.com/thegoddo/thegoddo/main/assets/hat.png" alt="Straw hat icon" height="40" />
-<br clear="right" />
 </div>
 <!-- markdownlint-enable MD033 MD013 -->
