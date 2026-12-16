@@ -25,6 +25,8 @@
 
 I build backend services and the AI systems that run on them: log pipelines that find root causes, code search over real repos, gateways with rate limiting and circuit breaking. I also like knowing how things work all the way down, so I write the low-level pieces too (interpreters, emulators, servers). **I am open to backend and AI engineering roles. [Get in touch](mailto:biswajitshaw220@gmail.com).**
 
+At work I built an MCP server for an HRMS app, so AI agents and tools can look up holidays, assigned tasks and more.
+
 During my internship I also worked on LLM evals for a Gemini model upgrade: unit tests that checked the answers our prompts produced, and human review to refine the prompts.
 
 ---
