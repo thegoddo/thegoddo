@@ -80,6 +80,32 @@ Non-blocking API gateway with JWT auth, Redis-backed rate limiting and circuit b
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📑 [DocuTrace](https://github.com/thegoddo/DocuTrace)
+
+Answers "what are the payment terms?" for a supplier, citing the exact source lines, from a document feed that sends duplicates, arrives out of order and withdraws documents.
+
+🧾 Says `conflicting_evidence` instead of guessing; stale revisions never overwrite newer ones, and tenants and roles never see each other's data
+
+`FastAPI` `SQLAlchemy` `Neon Postgres` `PyJWT` `Docker`
+
+<a href="https://docutrace-758n.onrender.com/docs"><img src="https://img.shields.io/badge/Live_API-Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Live API docs" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎭 [Shakespeare GPT](https://github.com/thegoddo/shakespeare-gpt)
+
+A character-level GPT I built from scratch and trained on Tiny Shakespeare, served as a chat app. The model runs in your browser, in a Web Worker, from a TypeScript port of the PyTorch code.
+
+🧪 Validation loss **1.657** nats/char; 3.3 MB of weights, no GPU or Python server needed ([training code](https://github.com/thegoddo/neetcode-gpt))
+
+`PyTorch` `TypeScript` `Next.js` `Neon Postgres`
+
+</td>
+</tr>
 </table>
 
 ### 🔧 Under the Hood
