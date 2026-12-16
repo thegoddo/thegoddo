@@ -71,8 +71,6 @@ REST API that assigns delivery orders to vehicles: high priority first, never ov
 
 `Java` `Spring Boot` `Docker`
 
-<a href="https://dispatch-load-balancer-ozup.onrender.com/swagger-ui.html"><img src="https://img.shields.io/badge/Live_API-Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Live API docs" /></a>
-
 </td>
 <td width="50%" valign="top">
 
