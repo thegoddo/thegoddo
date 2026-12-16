@@ -76,7 +76,7 @@ REST API that assigns delivery orders to vehicles: high priority first, never ov
 
 ### 🛡️ [Reactive Gateway](https://github.com/thegoddo/reactive_gateway)
 
-Non-blocking API gateway with JWT auth, Redis-backed rate limiting and circuit breaking in front of microservices.
+Non-blocking API gateway with Redis-backed rate limiting and circuit breaking in front of microservices.
 
 🔌 Trips when half of the last 20 requests fail, then serves a fallback for 15 s instead of cascading
 
