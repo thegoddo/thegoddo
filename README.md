@@ -13,7 +13,7 @@
 </p>
 
 <pre>
-    💼 SDE @ Figital Labs
+    💼 SDE @ Figital Labs • Open to new roles
     💻 System programming languages • Web Dev
     📖 Software architecture • Cyber Security
     🎮 Music • Games • Anime • Code • Art • One Piece
@@ -23,7 +23,7 @@
 <br clear="right" />
 </div>
 
-I like knowing how things work all the way down, so I build both ends: backend services and AI tools that hold up under real traffic, and the low-level pieces (interpreters, emulators, servers) underneath them.
+I like knowing how things work all the way down, so I build both ends: backend services and AI tools that hold up under real traffic, and the low-level pieces (interpreters, emulators, servers) underneath them. **I am open to backend, systems and full-stack SDE roles. [Get in touch](mailto:biswajitshaw220@gmail.com).**
 
 ---
 
