@@ -45,6 +45,8 @@ Takes uploaded or streamed logs, spots misbehaving services, groups related erro
 
 `FastAPI` `LangGraph` `Kafka` `PostgreSQL` `Redis` `Next.js`
 
+<a href="https://ai-incident-investigator-rho.vercel.app"><img src="https://img.shields.io/badge/Live_demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+
 </td>
 <td width="50%" valign="top">
 
