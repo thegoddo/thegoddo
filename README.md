@@ -110,6 +110,8 @@ A character-level GPT I built from scratch and trained on Tiny Shakespeare, serv
 
 `PyTorch` `TypeScript` `Next.js` `Neon Postgres`
 
+<a href="https://frontend-nu-eight-40.vercel.app"><img src="https://img.shields.io/badge/Live_demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+
 </td>
 </tr>
 </table>
@@ -129,7 +131,7 @@ Things I build to learn how stuff actually works:
 
 - **[Pathfinding Visualizer](https://github.com/thegoddo/pathfinding-visualizer)** ([live](https://pathfinding-visualizer-nine-psi.vercel.app)): A\*, Dijkstra and SSSP animated on real OpenStreetMap roads of Bhopal
 - **[NetWatch](https://github.com/thegoddo/NETWATCH)**: live 3D globe of DDoS attacks around the world, fed by Cloudflare Radar
-- **BaatCheet** ([frontend](https://github.com/thegoddo/frontend) · [backend](https://github.com/thegoddo/backend) · [live](https://frontend-nu-eight-40.vercel.app)): real-time chat with typing indicators, OTP email verification, media and location sharing
+- **BaatCheet** ([frontend](https://github.com/thegoddo/frontend) · [backend](https://github.com/thegoddo/backend)): real-time chat with typing indicators, OTP email verification, media and location sharing
 - **[Finance Backend](https://github.com/thegoddo/finance_backend)**: financial records API with role-based access, dashboard analytics and Swagger docs
 - **[ImageKit](https://github.com/thegoddo/imagekit)**: background removal and upscaling that run in the browser, so images never leave your machine
 
