@@ -4,7 +4,7 @@
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/thegoddo/thegoddo/main/assets/crew.png" alt="Strawhat crew art" width="25%" align="right" />
-<img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=600&size=30&duration=3500&pause=1000&color=A7A459&center=true&vCenter=true&width=760&height=60&lines=Hello+hello%2C+I%27m+theGoddo;I+build+backends%2C+systems+and+AI+tooling;Interpreters%2C+emulators%2C+gateways%2C+agents;Tech+goblin+and+strawhat+crew+wannabe+%E2%9C%A9" alt="Hello hello, I'm theGoddo. I build backends, systems and AI tooling. Interpreters, emulators, gateways, agents. Tech goblin and strawhat crew wannabe." width="70%" />
+<img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=600&size=30&duration=3500&pause=1000&color=A7A459&center=true&vCenter=true&width=760&height=60&lines=Hello+hello%2C+I%27m+theGoddo;Backend+%2B+AI+engineer;APIs%2C+pipelines%2C+agents%2C+interpreters;Tech+goblin+and+strawhat+crew+wannabe+%E2%9C%A9" alt="Hello hello, I'm theGoddo. Backend + AI engineer. APIs, pipelines, agents, interpreters. Tech goblin and strawhat crew wannabe." width="70%" />
 
 <p>
   <a href="https://thegoddo.me/"><img src="https://img.shields.io/badge/Portfolio-thegoddo.me-A7A459?style=for-the-badge&logoColor=white" alt="Portfolio: thegoddo.me" /></a>
@@ -23,7 +23,7 @@
 <br clear="right" />
 </div>
 
-I like knowing how things work all the way down, so I build both ends: backend services and AI tools that hold up under real traffic, and the low-level pieces (interpreters, emulators, servers) underneath them. **I am open to backend, systems and full-stack SDE roles. [Get in touch](mailto:biswajitshaw220@gmail.com).**
+I build backend services and the AI systems that run on them: log pipelines that find root causes, code search over real repos, gateways with rate limiting and circuit breaking. I also like knowing how things work all the way down, so I write the low-level pieces too (interpreters, emulators, servers). **I am open to backend and AI engineering roles. [Get in touch](mailto:biswajitshaw220@gmail.com).**
 
 ---
 
@@ -39,9 +39,22 @@ Takes uploaded or streamed logs, spots misbehaving services, groups related erro
 
 📈 Catches **80%** of subtle faults at a 0.1% false-alarm rate, beating z-scores (73%) and Isolation Forest (3%) on 280 injected faults
 
-`FastAPI` `LangGraph` `PostgreSQL` `Redis` `Next.js`
+`FastAPI` `LangGraph` `Kafka` `PostgreSQL` `Redis` `Next.js`
 
 </td>
+<td width="50%" valign="top">
+
+### 🧠 [AI Code Intelligence](https://github.com/thegoddo/ai_code_intelligense)
+
+Indexes a GitHub repo to answer questions about it, flag likely bugs and review pull requests.
+
+🐛 Found **7 of 7** planted bugs with no false alarms; right code in the top 10 for 10 of 11 questions
+
+`FastAPI` `Gemini` `pgvector` `Tree-sitter`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🚚 [Dispatch Load Balancer](https://github.com/thegoddo/dispatch_load_balancer)
@@ -53,19 +66,6 @@ REST API that assigns delivery orders to vehicles: high priority first, never ov
 `Java` `Spring Boot` `Docker`
 
 <a href="https://dispatch-load-balancer-ozup.onrender.com/swagger-ui.html"><img src="https://img.shields.io/badge/Live_API-Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Live API docs" /></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 [AI Code Intelligence](https://github.com/thegoddo/ai_code_intelligense)
-
-Indexes a GitHub repo to answer questions about it, flag likely bugs and review pull requests.
-
-🐛 Found **7 of 7** planted bugs with no false alarms; right code in the top 10 for 10 of 11 questions
-
-`FastAPI` `Gemini` `pgvector` `Tree-sitter`
 
 </td>
 <td width="50%" valign="top">
