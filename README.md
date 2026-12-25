@@ -112,7 +112,27 @@ A character-level GPT I built from scratch and trained on Tiny Shakespeare, serv
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🗣️ [Conversella](https://github.com/thegoddo/Conversella)
+
+Practice English, job interviews or US pronunciation out loud with a Live2D character who answers and lip-syncs in real time, then get a written report. No backend: the browser talks to Gemini directly, on your own key.
+
+🎯 Every mistake in a report must quote what you said; code checks the quote and drops the ones the model made up
+
+`TypeScript` `Next.js` `Gemini Live` `WebSockets` `Web Audio` `Live2D`
+
+<a href="https://conversella.thegoddo.workers.dev"><img src="https://img.shields.io/badge/Live_demo-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Live demo" /></a>
+
+</td>
+</tr>
 </table>
+
+### 🌍 Open Source
+
+- **[React Compiler](https://github.com/react/react/pull/38549)** (merged): fixed compiled components crashing when a file declares its own `Symbol`, in both the TypeScript and Rust compilers
+- **[Model Context Protocol](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3687)** (open, co-author): makes the draft JSON Schema accept decimals and `null` in `JSONValue`, and adds the missing `InvalidRequestError` example in the schema reference
 
 ### 🔧 Under the Hood
 
